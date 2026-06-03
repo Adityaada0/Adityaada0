@@ -1,134 +1,122 @@
-<h1 align="center">Hi, I'm Aditya 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Backend & Cloud Engineer · Django Developer · AWS & AI/ML Enthusiast</b><br/>
-  B.Tech Computer Engineering · 2025 Passout · Nagpur, Maharashtra 🇮🇳
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey,%20I'm%20Aditya%20👋&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descAlignY=60&descSize=20&animation=fadeIn" width="100%"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/connect-with-aditya" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</div>
+
+---
+
+### 🧑‍💻 About Me
+
+- 🎓 B.Tech in Computer Engineering
+- 🔭 Currently building full-stack & backend-heavy projects
+- ☁️ Passionate about **Cloud Infrastructure**, **API Design**, and **Automation**
+- 🤖 I love integrating AI/ML into real-world applications
+- 📬 Reach me at **adityaawathare29@gmail.com**
+- ⚡ Fun fact: I automate things so I can spend more time building things
+
+---
+
+### 🔗 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/connect-with-aditya/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:Adityaawathare29@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:adityaawathare29@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://github.com/Adityaada0" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 ---
 
-## 🙋‍♂️ About Me
+### 🛠️ Tech Stack
 
-- 🎓 B.Tech in Computer Engineering (2025)
-- ☁️ Passionate about **Backend Development, Cloud Infrastructure, DevOps & AI/ML Integration**
-- 🤖 Building AI-powered apps — Text-to-Image generation, LLM integrations & generative AI workflows
-- 🚀 Built production-grade apps on **AWS** serving **500+ monthly active users** at **99.9%+ uptime**
-- 🔐 Experienced with **secure REST APIs, Docker deployments, payment gateway integrations**
-- 📫 Reach me at **Adityaawathare29@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-**AI / ML**
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-**Languages & Frameworks**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
-![AWS CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### ☁️ [Cloud File Upload System with AWS S3](https://github.com/Adityaada0/cloud-file-manager)
-> Django · AWS S3 · IAM · CloudFront
-
-Architected a secure cloud storage system handling **500+ uploads/month** at **99.95% uptime**.
-IAM least-privilege policies + CloudFront CDN improved upload performance by **35%**.
-
----
-
-### 🖥️ [Production Django App on AWS EC2](https://github.com/Adityaada0/Deployment-Service-using-S3)
-> AWS EC2 · Docker · Nginx · Route 53
-
-Deployed a Django app serving **500+ MAU** at **99.9% uptime**. Docker builds cut deploy time by **55%**. Hardened with Route 53 DNS & port security.
-
----
-
-### 💳 Razorpay Payment Gateway Integration
-> Django · PostgreSQL · Webhooks · HMAC-SHA256
-
-End-to-end payment flow with **HMAC-SHA256 signature verification** and webhook retry strategy. ACID-compliant schema supporting **100+ concurrent payments**.
-
----
-
-### 🤖 [Text-to-Image Generator](https://github.com/Adityaada0/Text-to-Image-generator)
-> Python · Django · AI/ML APIs
-
-Django web app that generates AI images from text prompts using generative AI APIs.
-
----
-
-### 📹 [YouTube Editor-Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge)
-> TypeScript · Workflow Automation
-
-Bridges the workflow between video editors and creators with controlled approvals and automated YouTube delivery.
-
----
-
-## 🏅 Certifications
-
-| Certificate | Platform | Year |
-|---|---|---|
-| Cloud Computing | NPTEL | 2025 |
-| SQL (Advanced) | HackerRank | 2025 |
-| Python Programming | HackerRank | 2024 |
-| JavaScript (Basic) | HackerRank | 2024 |
-| CSS Styling | HackerRank | 2024 |
-| Social Networks | NPTEL | 2025 |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Adityaada0&theme=tokyonight&hide_border=true" width="60%"/>
+#### Languages
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adityaada0&theme=tokyonight" width="90%"/>
+#### Backend & Frameworks
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+</p>
+
+#### Cloud & DevOps
+<p>
+  <img src="https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BullMQ-FF4500?style=for-the-badge&logo=bull&logoColor=white"/>
+</p>
+
+#### Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+|--------|-------------|-------|
+| [🎬 YouTube Editor-Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge) | Secure approval workflow between video editors and creators with automated YouTube delivery | TypeScript, Next.js, AWS S3, BullMQ, Redis, PostgreSQL |
+| [☁️ Deployment Service using S3](https://github.com/Adityaada0/Deployment-Service-using-S3) | Deploy React apps to S3 static hosting automatically | TypeScript, AWS S3 |
+| [🤖 Text-to-Image Generator](https://github.com/Adityaada0/Text-to-Image-generator) | Django web app that generates AI images from text prompts | Python, Django |
+| [📈 Predicting Tesla Stock Price](https://github.com/Adityaada0/predicting-tesla-stock-price) | ML model for Tesla stock price prediction using historical data | Python, Jupyter, ML |
+| [📁 Cloud File Manager](https://github.com/Adityaada0/cloud-file-manager) | Cloud-based file management system | PHP |
+| [🖼️ Image Generator](https://github.com/Adityaada0/image-generator) | Lightweight local image generator using web resources | HTML, JavaScript |
+
+---
+
+### 📊 GitHub Stats
+
 <p align="center">
-  <i>"Building scalable systems, one deployment at a time."</i><br/><br/>
-  <b>Open to Backend / Cloud / Full Stack roles — Available for opportunities!</b>
+  <img src="https://github-readme-stats.vercel.app/api?username=Adityaada0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityaada0&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityaada0&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Adityaada0&theme=tokyonight&no-frame=true&column=6&margin-w=10" />
+</p>
+
+---
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adityaada0&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+
+</div>
