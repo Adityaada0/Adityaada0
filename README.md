@@ -6,7 +6,7 @@
 ### 🧑‍💻 About Me
 
 - 🎓 B.Tech in Computer Engineering (2025)
-- 💼 AI/ML Engineer at **Yugavist InfraDesign**, applying AI, ML, OCR, and computer vision to real-world BIM & construction workflows
+- 💼 AI/ML Engineer
 - 🏗️ Build Python pipelines that extract text, dimensions, symbols, and annotations from engineering/construction drawings and convert them into structured data — work has driven ~30% improvement in data-processing efficiency
 - 🧠 Hands-on across the full cycle: experimenting with CV/OCR approaches, building, testing, debugging, and handling real-world drawing edge cases
 - 🛠️ Contributed to the [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) open-source codebase (INT8 calibration support for TensorRT/OpenVINO exports)
