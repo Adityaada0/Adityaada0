@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Aditya 👋</h1>
-<p align="center">AI/ML Engineer at Yugavist InfraDesign • Python, Computer Vision, AWS & Backend • Agentic AI</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Aditya%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI/ML%20Engineer%20at%20Yugavist%20InfraDesign%20•%20Python,%20Computer%20Vision,%20AWS%20%26%20Backend&descAlignY=58&descSize=16&animation=fadeIn" />
+</p>
 
 ---
 
@@ -86,4 +87,4 @@
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adityaada0&theme=tokyonight&hide_border=true)
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adityaada0&theme=tokyo-night&hide_border=true&area=true)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
