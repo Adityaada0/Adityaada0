@@ -1,122 +1,89 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hey,%20I'm%20Aditya%20👋&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descAlignY=60&descSize=20&animation=fadeIn" width="100%"/>
-
-</div>
+<h1 align="center">Hi, I'm Aditya 👋</h1>
+<p align="center">AI/ML Engineer at Yugavist InfraDesign • Python, Computer Vision, AWS & Backend • Agentic AI</p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-- 🎓 B.Tech in Computer Engineering
-- 🔭 Currently building full-stack & backend-heavy projects
-- ☁️ Passionate about **Cloud Infrastructure**, **API Design**, and **Automation**
-- 🤖 I love integrating AI/ML into real-world applications
-- 📬 Reach me at **adityaawathare29@gmail.com**
-- ⚡ Fun fact: I automate things so I can spend more time building things
+- 🎓 B.Tech in Computer Engineering (2025)
+- 💼 AI/ML Engineer at **Yugavist InfraDesign**, applying AI, ML, OCR, and computer vision to real-world BIM & construction workflows
+- 🏗️ Build Python pipelines that extract text, dimensions, symbols, and annotations from engineering/construction drawings and convert them into structured data — work has driven ~30% improvement in data-processing efficiency
+- 🧠 Hands-on across the full cycle: experimenting with CV/OCR approaches, building, testing, debugging, and handling real-world drawing edge cases
+- 🛠️ Contributed to the [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) open-source codebase (INT8 calibration support for TensorRT/OpenVINO exports)
+- 📬 Reach me at **<adityaawathare29@gmail.com>**
 
 ---
 
 ### 🔗 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/connect-with-aditya/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:adityaawathare29@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/Adityaada0" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/connect-with-aditya/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaawathare29@gmail.com)
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### Languages
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+**AI / ML**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
-#### Backend & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-</p>
+**Backend & Cloud**
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-#### Cloud & DevOps
-<p>
-  <img src="https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BullMQ-FF4500?style=for-the-badge&logo=bull&logoColor=white"/>
-</p>
+**Frontend**
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-#### Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
+**Languages & Tools**
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Work
 
 | Project | Description | Stack |
-|--------|-------------|-------|
-| [🎬 YouTube Editor-Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge) | Secure approval workflow between video editors and creators with automated YouTube delivery | TypeScript, Next.js, AWS S3, BullMQ, Redis, PostgreSQL |
-| [☁️ Deployment Service using S3](https://github.com/Adityaada0/Deployment-Service-using-S3) | Deploy React apps to S3 static hosting automatically | TypeScript, AWS S3 |
+|---|---|---|
+| [🧩 Ultralytics YOLO — INT8 Calibration Batch](https://github.com/ultralytics/ultralytics/pull/24482) | Open-source contribution adding optional `calibration_batch` support for INT8 TensorRT/OpenVINO exports, with input validation, batch safeguards, and regression tests — PR approved by maintainers and passed all CI checks | Python, TensorRT, OpenVINO, Computer Vision |
+| 🏗️ AEC Drawing Data Extraction (Yugavist InfraDesign) | Python pipelines using OCR & computer vision to convert unstructured construction/engineering drawings into structured data, handling real-world drawing variation and edge cases | Python, OCR, Computer Vision |
+| [🎬 YouTube Editor-Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge) | Approval workflow connecting video editors and creators, with automated delivery to YouTube once content is approved | TypeScript, Next.js, AWS S3, BullMQ, Redis, PostgreSQL |
+| ☁️ Production AWS Deployment | End-to-end production setup on EC2 with Elastic IP, Route 53 custom domain, RDS (MySQL), and an Application Load Balancer with SSL-secured HTTPS listeners | AWS EC2, RDS, ALB, Route 53 |
 | [🤖 Text-to-Image Generator](https://github.com/Adityaada0/Text-to-Image-generator) | Django web app that generates AI images from text prompts | Python, Django |
-| [📈 Predicting Tesla Stock Price](https://github.com/Adityaada0/predicting-tesla-stock-price) | ML model for Tesla stock price prediction using historical data | Python, Jupyter, ML |
-| [📁 Cloud File Manager](https://github.com/Adityaada0/cloud-file-manager) | Cloud-based file management system | PHP |
-| [🖼️ Image Generator](https://github.com/Adityaada0/image-generator) | Lightweight local image generator using web resources | HTML, JavaScript |
+| [🧠 Jarvis AI](https://github.com/Adityaada0/jarvis-ai) | Personal AI assistant project exploring voice/task automation | Jupyter Notebook, Python |
+| [📈 Predicting Tesla Stock Price](https://github.com/Adityaada0/predicting-tesla-stock-price) | ML model forecasting Tesla stock price using historical data | Python, Jupyter, ML |
+
+---
+
+### 📜 Certifications
+
+- HackerRank — SQL (Advanced), SQL (Basic), JavaScript (Intermediate & Basic), CSS
+- NPTEL — Cloud Computing, Social Networks
+- LinkedIn Learning — Artificial Intelligence and Business Strategy, What Is Generative AI?
+
+---
+
+### 🎯 Currently
+
+- Building OCR/computer vision pipelines for the AEC/BIM domain at Yugavist InfraDesign
+- Deepening expertise in agentic AI and ML systems design
+- Open to collaborating on computer vision, backend, or AI-integrated projects — feel free to reach out
 
 ---
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adityaada0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityaada0&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adityaada0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Adityaada0&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adityaada0&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adityaada0&theme=tokyonight&hide_border=true)
 
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adityaada0&theme=tokyonight&no-frame=true&column=6&margin-w=10" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adityaada0&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
-
-</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adityaada0&theme=tokyo-night&hide_border=true&area=true)
