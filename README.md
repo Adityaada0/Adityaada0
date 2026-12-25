@@ -4,6 +4,8 @@
   <a href="https://github.com/microsoft/apm/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaada0"><img src="https://img.shields.io/badge/Microsoft_APM-Contributor-0067B8?style=flat&amp;labelColor=182C46" alt="Microsoft APM contributor — view merged pull requests"></a>
   &nbsp;
   <a href="https://github.com/ultralytics/ultralytics/pull/27936"><img src="https://img.shields.io/badge/Ultralytics_YOLO-Contributor-5B46BA?style=flat&amp;labelColor=182C46" alt="Ultralytics YOLO contributor — view merged pull request"></a>
+  &nbsp;
+  <a href="https://github.com/mertkayacs/xdfdet/pull/72"><img src="https://img.shields.io/badge/xdfdet-Contributor-087F73?style=flat&amp;labelColor=182C46" alt="xdfdet contributor — view merged pull request"></a>
 </p>
 
 <p align="center">
@@ -13,7 +15,7 @@
   <a href="#open-source">Open source</a>
 </p>
 
-I build Python and TypeScript applications that connect AI models to everyday tasks, from booking an appointment to publishing a video. I also contribute to **Microsoft APM** and **Ultralytics YOLO**.
+I build Python and TypeScript applications that connect AI models to everyday tasks, from booking an appointment to publishing a video. I’ve contributed to **Microsoft APM**, **Ultralytics YOLO** and **xdfdet**.
 
 I like finding the input that breaks an assumption. In YOLO, that meant asking what happens when [a grayscale conversion gets more than four channels](https://github.com/ultralytics/ultralytics/pull/27936).
 
@@ -42,6 +44,7 @@ Submit a repository URL and follow the build over WebSockets. An API queues the 
 | --- | --- | --- |
 | [Microsoft APM #7947](https://github.com/microsoft/apm/pull/7947) | Fixed a bug that duplicated packages when a wildcard skill reset used different capitalization. Added regression tests for both dependency sections. | Merged |
 | [Ultralytics YOLO #27936](https://github.com/ultralytics/ultralytics/pull/27936) | Fixed grayscale conversion for multispectral NumPy images with more than four channels. | Merged |
+| [xdfdet #72](https://github.com/mertkayacs/xdfdet/pull/72) | Fixed video pairing so training and evaluation include cropped MOV, AVI and MKV clips alongside MP4. Added a regression test for all four formats. | Merged |
 | [Microsoft APM #7895](https://github.com/microsoft/apm/pull/7895) | Made the OpenCode installation test catch both missing and duplicate targets. | Merged |
 | [Microsoft APM #7841](https://github.com/microsoft/apm/pull/7841) | Fixed a test that could pass even when the declared MCP server was missing. | Merged |
 
