@@ -1,27 +1,44 @@
-# Hi, I'm Aditya 👋
+<img src="./aditya-header.svg" width="100%" alt="Aditya — Software engineer working on applied AI, computer vision and backend systems">
 
-I build computer vision tools and backend services in Python. I’m especially interested in how ML systems handle unexpected inputs and how to catch those edge cases in tests.
+<p align="center">
+  <a href="https://www.linkedin.com/in/connect-with-aditya/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:adityaawathare29@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
+  <a href="#open-source">Open source</a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/connect-with-aditya/) · [Email](mailto:adityaawathare29@gmail.com)
+I build Python and TypeScript applications that connect AI models to everyday tasks, from booking an appointment to publishing a video. I also contribute to **Microsoft APM** and **Ultralytics YOLO**.
 
-## Merged open-source contributions
-
-- **[Ultralytics YOLO #27936](https://github.com/ultralytics/ultralytics/pull/27936)** — Fixed a crash when converting multispectral NumPy images with more than four channels to grayscale.
-- **[Microsoft APM #7895](https://github.com/microsoft/apm/pull/7895)** — Strengthened a test so it catches both missing and duplicate OpenCode targets during skill installation.
-- **[Microsoft APM #7841](https://github.com/microsoft/apm/pull/7841)** — Updated a test to verify that the MCP configuration includes the declared server. Previously, an empty result could pass.
+I like finding the input that breaks an assumption. In YOLO, that meant asking what happens when [a grayscale conversion gets more than four channels](https://github.com/ultralytics/ultralytics/pull/27936).
 
 ## Selected projects
 
-| Project | What it does | Built with |
+### [VoiceOps · AI receptionist](https://github.com/Adityaada0/voiceops-ai-receptionist)
+
+A caller asks for a haircut tomorrow afternoon. VoiceOps can check a sample calendar, record a booking and read the confirmation aloud. It can also look up answers in a business FAQ and log leads for follow-up.
+
+`Python` `FastAPI` `Groq` `Web Speech API` &nbsp; [Architecture](https://github.com/Adityaada0/voiceops-ai-receptionist#architecture) · [Evaluation code](https://github.com/Adityaada0/voiceops-ai-receptionist/blob/main/eval/test_calls.py)
+
+### [Deployment service · GitHub to S3](https://github.com/Adityaada0/Deployment-Service-using-S3)
+
+Submit a repository URL and follow the build over WebSockets. An API queues the job in Redis, a worker uploads the build output to S3, and a separate service routes requests by hostname.
+
+`AWS S3` `Redis` `WebSockets` `React` &nbsp; [Deployment flow](https://github.com/Adityaada0/Deployment-Service-using-S3#how-it-works)
+
+| More projects | What I built |
+| --- | --- |
+| [YouTube Editor–Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge) | Editors upload to S3. Creators approve the video before a BullMQ worker publishes it to YouTube. |
+| [Text-to-Image Generator](https://github.com/Adityaada0/Text-to-Image-generator) | A Django and React app for experimenting with Stable Diffusion prompts, guidance and image resolution. |
+
+## Open source
+
+| Project | Contribution | Status |
 | --- | --- | --- |
-| [YouTube Editor–Creator Bridge](https://github.com/Adityaada0/Youtube-editor-creator-bridge) | Lets editors submit videos and creators approve them for automatic upload to YouTube. | Next.js, TypeScript, S3, Redis |
-| [Text-to-Image Generator](https://github.com/Adityaada0/Text-to-Image-generator) | Turns text prompts into images using Stable Diffusion. | Python, Django, React |
-| [Tesla Stock Price Forecasting](https://github.com/Adityaada0/predicting-tesla-stock-price) | Explores how an LSTM models historical closing prices. | Python, Jupyter |
+| [Microsoft APM #7947](https://github.com/microsoft/apm/pull/7947) | Prevent duplicate package entries when a wildcard skill reset uses different capitalization. Added regression tests for both dependency sections. | Open |
+| [Ultralytics YOLO #27936](https://github.com/ultralytics/ultralytics/pull/27936) | Fixed grayscale conversion for multispectral NumPy images with more than four channels. | Merged |
+| [Microsoft APM #7895](https://github.com/microsoft/apm/pull/7895) | Made the OpenCode installation test catch both missing and duplicate targets. | Merged |
+| [Microsoft APM #7841](https://github.com/microsoft/apm/pull/7841) | Fixed a test that could pass even when the declared MCP server was missing. | Merged |
 
-## Tools I use
+---
 
-- **Computer vision and ML** · Python, NumPy, OpenCV, Matplotlib
-- **Backend and cloud** · Django, Django REST Framework, PostgreSQL, MongoDB, AWS
-- **Frontend** · TypeScript, React, Next.js
-
-I graduated with a B.Tech in Computer Engineering in 2025. I’m open to collaborating on computer vision, ML tooling, and backend projects.
+B.Tech in Computer Engineering, 2025. Open to collaborating on **computer vision**, **ML tooling** and **backend systems**. [Get in touch →](mailto:adityaawathare29@gmail.com)
