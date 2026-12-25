@@ -1,6 +1,12 @@
 <img src="./aditya-header.svg" width="100%" alt="Aditya — Software engineer working on applied AI, computer vision and backend systems">
 
 <p align="center">
+  <a href="https://github.com/microsoft/apm/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaada0"><img src="https://img.shields.io/badge/Microsoft_APM-Contributor-0067B8?style=flat&amp;labelColor=182C46" alt="Microsoft APM contributor — view merged pull requests"></a>
+  &nbsp;
+  <a href="https://github.com/ultralytics/ultralytics/pull/27936"><img src="https://img.shields.io/badge/Ultralytics_YOLO-Contributor-5B46BA?style=flat&amp;labelColor=182C46" alt="Ultralytics YOLO contributor — view merged pull request"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/connect-with-aditya/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="mailto:adityaawathare29@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
   <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
