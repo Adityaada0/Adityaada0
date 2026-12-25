@@ -34,7 +34,7 @@ Submit a repository URL and follow the build over WebSockets. An API queues the 
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| [Microsoft APM #7947](https://github.com/microsoft/apm/pull/7947) | Prevent duplicate package entries when a wildcard skill reset uses different capitalization. Added regression tests for both dependency sections. | Open |
+| [Microsoft APM #7947](https://github.com/microsoft/apm/pull/7947) | Fixed a bug that duplicated packages when a wildcard skill reset used different capitalization. Added regression tests for both dependency sections. | Merged |
 | [Ultralytics YOLO #27936](https://github.com/ultralytics/ultralytics/pull/27936) | Fixed grayscale conversion for multispectral NumPy images with more than four channels. | Merged |
 | [Microsoft APM #7895](https://github.com/microsoft/apm/pull/7895) | Made the OpenCode installation test catch both missing and duplicate targets. | Merged |
 | [Microsoft APM #7841](https://github.com/microsoft/apm/pull/7841) | Fixed a test that could pass even when the declared MCP server was missing. | Merged |
