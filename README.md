@@ -3,6 +3,8 @@
 <p align="center">
   <a href="https://github.com/microsoft/apm/pulls?q=is%3Apr+is%3Amerged+author%3AAdityaada0"><img src="https://img.shields.io/badge/Microsoft_APM-Contributor-0067B8?style=flat&amp;labelColor=182C46" alt="Microsoft APM contributor — view merged pull requests"></a>
   &nbsp;
+  <a href="https://github.com/GoogleCloudPlatform/gce-rescue/pull/339"><img src="https://img.shields.io/badge/Google_Cloud_GCE_Rescue-Contributor-1769C2?style=flat&amp;labelColor=182C46" alt="Google Cloud GCE Rescue contributor — view merged pull request"></a>
+  &nbsp;
   <a href="https://github.com/ultralytics/ultralytics/pull/27936"><img src="https://img.shields.io/badge/Ultralytics_YOLO-Contributor-5B46BA?style=flat&amp;labelColor=182C46" alt="Ultralytics YOLO contributor — view merged pull request"></a>
   &nbsp;
   <a href="https://github.com/mertkayacs/xdfdet/pull/72"><img src="https://img.shields.io/badge/xdfdet-Contributor-087F73?style=flat&amp;labelColor=182C46" alt="xdfdet contributor — view merged pull request"></a>
@@ -15,7 +17,7 @@
   <a href="#open-source">Open source</a>
 </p>
 
-I build Python and TypeScript applications that connect AI models to everyday tasks, from booking an appointment to publishing a video. I’ve contributed to **Microsoft APM**, **Ultralytics YOLO** and **xdfdet**.
+I build Python and TypeScript applications that connect AI models to everyday tasks, from booking an appointment to publishing a video. I’m an open source contributor to **Microsoft APM**, **Google Cloud GCE Rescue**, **Ultralytics YOLO** and **xdfdet**.
 
 I like finding the input that breaks an assumption. In YOLO, that meant asking what happens when [a grayscale conversion gets more than four channels](https://github.com/ultralytics/ultralytics/pull/27936).
 
@@ -42,6 +44,7 @@ Submit a repository URL and follow the build over WebSockets. An API queues the 
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| [Google Cloud GCE Rescue #339](https://github.com/GoogleCloudPlatform/gce-rescue/pull/339) | Fixed a bug that made healthy Windows VMs appear broken when an old boot error remained on serial port 2. Added regression tests for diagnosis and post-repair checks. | Merged |
 | [Microsoft APM #7947](https://github.com/microsoft/apm/pull/7947) | Fixed a bug that duplicated packages when a wildcard skill reset used different capitalization. Added regression tests for both dependency sections. | Merged |
 | [Ultralytics YOLO #27936](https://github.com/ultralytics/ultralytics/pull/27936) | Fixed grayscale conversion for multispectral NumPy images with more than four channels. | Merged |
 | [xdfdet #72](https://github.com/mertkayacs/xdfdet/pull/72) | Fixed video pairing so training and evaluation include cropped MOV, AVI and MKV clips alongside MP4. Added a regression test for all four formats. | Merged |
